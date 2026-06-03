@@ -1,0 +1,1 @@
+Taller practoco de git para softwareone
